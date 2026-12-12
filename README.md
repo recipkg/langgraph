@@ -1,5 +1,9 @@
 # LangGraph 配方
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1438008335.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872258387&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 ![LangGraph 官方标识](https://raw.githubusercontent.com/langchain-ai/langgraph/3521f08e21a7d89c28331191374bc85c11ecb6e2/.github/images/logo-light.svg)
 
 将这份配方交给 Agent，可重建 Python LangGraph 的核心合同：状态图、节点与路由、流式更新、检查点，以及可暂停和恢复的工作流。
